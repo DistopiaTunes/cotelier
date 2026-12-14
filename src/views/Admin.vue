@@ -1,5 +1,5 @@
 <script setup>
-import { ref, computed, onMounted, onUnmounted } from 'vue';
+import { ref, computed, onMounted, onUnmounted, nextTick } from 'vue';
 import { RouterLink } from 'vue-router';
 import { WEEKDAYS, DEFAULT_BUTTON_LABEL, parseSchedule, mapTeachers, whatsappLink } from '../data/site.js';
 
@@ -132,6 +132,51 @@ function duplicateClass(item) {
     const copy = { ...item, title: item.title + ' (cópia)' };
     list.splice(list.indexOf(item) + 1, 0, copy);
     openItem.value = copy;
+}
+
+// Troca o nome do dia de origem pelo de destino num texto, mantendo plural e maiúscula.
+// Ex.: "Terças-feiras das *14h*" (Terça -> Quinta) => "Quintas-feiras das *14h*"
+function replaceDayName(text, fromDay, toDay) {
+    if (!text) return text;
+    const stem = (day) => day.replace('-feira', '');
+    const from = stem(fromDay).toLowerCase();
+    const to = stem(toDay).toLowerCase();
+    const toIsFeira = toDay.includes('-feira');
+    // artigo/preposição antes do dia: "nas terças" -> "nos sábados", "às terças" -> "aos sábados"
+    const fem = { a: 'a', as: 'as', na: 'na', nas: 'nas', da: 'da', das: 'das', 'à': 'à', 'às': 'às', o: 'a', os: 'as', no: 'na', nos: 'nas', do: 'da', dos: 'das', ao: 'à', aos: 'às' };
+    const masc = { a: 'o', as: 'os', na: 'no', nas: 'nos', da: 'do', das: 'dos', 'à': 'ao', 'às': 'aos', o: 'o', os: 'os', no: 'no', nos: 'nos', do: 'do', dos: 'dos', ao: 'ao', aos: 'aos' };
+    const re = new RegExp(`(?:(^|[\\s(])(n?as?|d?as?|n?os?|d?os?|às?|aos?)\\s)?(${from})(s?)(-feira(s?))?`, 'gi');
+    return text.replace(re, (match, before, article, word, plural, feira, feiraPlural) => {
+        const isPlural = Boolean(plural || feiraPlural);
+        let out = to + (isPlural ? 's' : '');
+        if (toIsFeira) out += '-feira' + (isPlural ? 's' : '');
+        if (word[0] === word[0].toUpperCase()) out = out[0].toUpperCase() + out.slice(1);
+        if (!article) return out;
+        let art = (toIsFeira ? fem : masc)[article.toLowerCase()] || article;
+        if (article[0] === article[0].toUpperCase()) art = art[0].toUpperCase() + art.slice(1);
+        return `${before}${art} ${out}`;
+    });
+}
+
+const copyNotice = ref('');
+
+function copyToDay(item, day) {
+    if (!day) return;
+    const copy = {
+        ...item,
+        day,
+        schedule: replaceDayName(item.schedule, item.day, day),
+        whatsappMessage: replaceDayName(item.whatsappMessage, item.day, day),
+    };
+    const list = data.value.schedule;
+    const lastIdx = list.map((c) => c.day).lastIndexOf(day);
+    list.splice(lastIdx === -1 ? list.length : lastIdx + 1, 0, copy);
+    openItem.value = copy;
+    copyNotice.value = `Aula copiada para ${day}. Confira o horário antes de salvar.`;
+    setTimeout(() => (copyNotice.value = ''), 6000);
+    nextTick(() => {
+        document.querySelector(`[data-class-idx="${list.indexOf(copy)}"]`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
 }
 
 function removeClass(item) {
@@ -278,7 +323,7 @@ const btn = 'px-3 py-1.5 rounded text-sm border border-stone-300 bg-white hover:
                     <p v-if="!group.items.length" class="text-sm text-stone-400 italic mb-4">Nenhuma aula — este dia não aparece no site.</p>
 
                     <div class="space-y-2">
-                        <div v-for="(item, i) in group.items" :key="i" class="bg-white rounded-lg border border-stone-200 shadow-sm">
+                        <div v-for="(item, i) in group.items" :key="i" :data-class-idx="data.schedule.indexOf(item)" class="bg-white rounded-lg border border-stone-200 shadow-sm">
                             <div class="flex items-center gap-3 p-3 cursor-pointer" @click="toggle(item)">
                                 <img v-if="teachersById[item.teacherId]" :src="teachersById[item.teacherId].image" class="w-8 h-8 rounded-full object-cover" />
                                 <div class="flex-1 min-w-0">
@@ -344,7 +389,15 @@ const btn = 'px-3 py-1.5 rounded text-sm border border-stone-300 bg-white hover:
                                     <input v-model="item.whatsappMessage" :class="input" />
                                     <a :href="whatsappLink(data.whatsappNumber, item.whatsappMessage)" target="_blank" class="text-xs text-green-700 hover:underline">testar link</a>
                                 </div>
-                                <div class="md:col-span-2 flex gap-2 justify-end">
+                                <div class="md:col-span-2 flex flex-wrap gap-2 justify-end items-center">
+                                    <select
+                                        :class="btn"
+                                        title="Cria uma cópia desta aula, com os mesmos dados, no dia escolhido"
+                                        @change="copyToDay(item, $event.target.value); $event.target.value = ''"
+                                    >
+                                        <option value="">Copiar para…</option>
+                                        <option v-for="d in WEEKDAYS" :key="d" :value="d">{{ d }}</option>
+                                    </select>
                                     <button @click="duplicateClass(item)" :class="btn">Duplicar</button>
                                     <button @click="removeClass(item)" :class="btn + ' text-red-600'">Excluir</button>
                                 </div>
@@ -458,7 +511,8 @@ const btn = 'px-3 py-1.5 rounded text-sm border border-stone-300 bg-white hover:
         <div class="fixed bottom-0 inset-x-0 bg-white border-t border-stone-200 shadow-lg z-30">
             <div class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center gap-3">
                 <div class="flex-1 text-sm min-w-[200px]">
-                    <p v-if="error" class="text-red-600">{{ error }}</p>
+                    <p v-if="copyNotice" class="text-blue-700">{{ copyNotice }}</p>
+                    <p v-else-if="error" class="text-red-600">{{ error }}</p>
                     <p v-else-if="success" class="text-green-700">
                         Publicado! O site será atualizado em cerca de 1 minuto.
                         <a v-if="success.commit" :href="success.commit" target="_blank" class="underline">ver commit</a>
