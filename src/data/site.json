@@ -135,16 +135,6 @@
     },
     {
       "day": "Terça-feira",
-      "title": "Oficina Livre de Pintura em Tela",
-      "teacherId": 8,
-      "available": true,
-      "schedule": "Terças-feiras das *18:30 às 20:00h* - Faixa etária: a partir de 8 anos",
-      "description": "Ideal para quem deseja desenvolver ou aprimorar suas habilidades em pintura. Aprenda técnicas, explore materiais e aprofunde seus conhecimentos para ampliar sua expressão artística na pintura.",
-      "buttonLabel": "Agende uma aula experimental",
-      "whatsappMessage": "Olá! Gostaria de informações sobre o curso do Prof. Diego nas terças-feiras"
-    },
-    {
-      "day": "Terça-feira",
       "title": "Nascimento da Arte - Oficina de Pintura em Tela",
       "teacherId": 8,
       "available": true,
@@ -192,6 +182,16 @@
       "description": "Ideal para adolescentes e adultos que desejam desenvolver ou aprimorar suas habilidades em artes visuais. Aprenda e aprofunde técnicas de desenho e pintura, incluindo luz e sombra, proporção, teoria das cores e outros fundamentos para elevar sua expressão artística.",
       "buttonLabel": "Agende uma aula experimental",
       "whatsappMessage": "Olá! Gostaria de informações sobre o curso da Prof. Márcia nas quartas-feiras"
+    },
+    {
+      "day": "Quarta-feira",
+      "title": "Nascimento da Arte - Oficina de Pintura em Tela",
+      "teacherId": 8,
+      "available": true,
+      "schedule": "Quartas-feiras das *19h às 20h30*",
+      "description": "Ideal para quem deseja desenvolver ou aprimorar suas habilidades em pintura. Aprenda técnicas, explore materiais e aprofunde seus conhecimentos para ampliar sua expressão artística na pintura.",
+      "buttonLabel": "Agende uma aula experimental",
+      "whatsappMessage": "Olá! Gostaria de informações sobre o curso "
     },
     {
       "day": "Quinta-feira",
