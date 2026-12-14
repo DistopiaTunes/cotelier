@@ -5,6 +5,8 @@ import PinturaEmTela from '../views/PinturaEmTela.vue'
 const routes = [
   { path: '/', name: 'home', component: Cotelier },
   { path: '/pintura-em-tela', name: 'pintura-em-tela', component: PinturaEmTela },
+  // carregado sob demanda: não pesa no site para os visitantes
+  { path: '/admin', name: 'admin', component: () => import('../views/Admin.vue') },
 ]
 
 export const router = createRouter({

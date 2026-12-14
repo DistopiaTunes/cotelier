@@ -1,6 +1,7 @@
 <script setup>
 import { ref, onMounted, onUnmounted } from 'vue'
 import { RouterLink } from 'vue-router'
+import { siteData } from '../data/site.js'
 
 const headerVisible = ref(false)
 const mobileMenuOpen = ref(false)
@@ -11,33 +12,8 @@ const waPintura =
     'Olá! Gostaria de informações sobre o curso de Pintura em Tela no Cotelier'
   )
 
-const horarios = [
-  {
-    dia: 'Terça-feira',
-    faixa: '14h às 15h30',
-    publico: 'A partir de 12 anos',
-  },
-  {
-    dia: 'Terça-feira',
-    faixa: '16h às 17h30',
-    publico: 'De 8 a 11 anos',
-  },
-  {
-    dia: 'Quarta-feira',
-    faixa: '8h às 9h30',
-    publico: 'A partir de 12 anos',
-  },
-  {
-    dia: 'Quarta-feira',
-    faixa: '14h às 15h30',
-    publico: 'De 8 a 11 anos',
-  },
-  {
-    dia: 'Quarta-feira',
-    faixa: '16h às 17h30',
-    publico: 'A partir de 12 anos',
-  },
-]
+// Horários vêm de src/data/site.json — edite pelo painel em /admin
+const horarios = siteData.pinturaEmTela
 
 const checkHeaderVisibility = () => {
   const hero = document.querySelector('header')

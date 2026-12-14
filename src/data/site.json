@@ -1,0 +1,264 @@
+{
+  "whatsappNumber": "554130492413",
+  "teachers": [
+    {
+      "id": 1,
+      "name": "Márcia Espíndola",
+      "role": "Idealizadora do Cotelier, Artista e Professora",
+      "bio": "Márcia Espíndola é artista plástica e educadora com mais de 30 anos de experiência, formada pela Faculdade de Artes do Paraná. Fundadora do Cotelier, se dedica ao ensino de Desenho Artístico e Pintura em Tela para todas as idades, promovendo um ambiente acolhedor, inclusivo e voltado ao desenvolvimento da expressão artística.",
+      "fullBio": "Marcia  Espíndola é artista plástica e educadora em artes, formada pela Faculdade de Artes do Paraná, com ampla experiência no ensino de desenho artístico e pintura em tela. Atua há mais de 30 anos na formação artística de crianças, jovens e adultos, sendo fundadora e orientadora do Cotelier – Espaço Artístico Colaborativo.",
+      "image": "https://raw.githubusercontent.com/DistopiaTunes/cotelier/refs/heads/main/src/assets/img/profs/marcia2.jpeg",
+      "instagram": "https://instagram.com/marciaespindolame",
+      "instagramLabel": "@marciaespindolame"
+    },
+    {
+      "id": 2,
+      "name": "Raphael Francisco",
+      "role": "Artista multidisciplinar e Professor",
+      "bio": "Raphael é mestre em pintura pela UNESPAR, atua há mais de 10 anos explorando, experimentando e ensinando diversas técnicas e materiais nas artes visuais. Sua abordagem une fundamentos clássicos a práticas atuais, com foco em inovação e investigação artística.",
+      "fullBio": "Raphael é mestre em pintura pela UNESPAR, com mais de 10 anos de atuação na prática e ensino das artes visuais. Sua abordagem destaca a experimentação e o domínio de diferentes técnicas e materiais, buscando conciliar fundamentos clássicos com práticas artísticas atuais. Está sempre em busca de aprimoramento e inovação, trazendo uma visão ousada e investigativa para suas obras, especialmente quando trabalha com abstração, arte digital e pesquisas em linguagens visuais emergentes.",
+      "image": "https://raw.githubusercontent.com/DistopiaTunes/cotelier/refs/heads/main/src/assets/img/profs/raphael.jpg",
+      "instagram": "https://instagram.com/raphael.ars",
+      "instagramLabel": "@raphael.ars"
+    },
+    {
+      "id": 3,
+      "name": "Mônica Lara",
+      "role": "Artista plástica, Tatuadora e Professora",
+      "bio": "Mônica Lara é uma artista plástica, tatuadora e professora de artes visuais. Sua abordagem é contemporânea e inovadora, sempre buscando novas formas de inspirar seus alunos. Possui experiência com diversas linguagens, técnicas mistas e projetos artísticos autorais, conectando criatividade e sensibilidade ao estimular o desenvolvimento pessoal por meio da arte.",
+      "fullBio": "Especializada em conduzir processos criativos com o público 60+.  Monica é focada em promover expressão, autonomia e bem-estar por meio da arte, sempre valorizando as histórias, vivências e identidades de cada pessoa. Desenvolve oficinas e aulas de pintura e desenho  que exploram pintura, colagem, técnicas manuais e experimentações sensoriais, criando ambientes acolhedores onde cada participante se sente confiante para descobrir novas formas de se expressar. \"Acredito profundamente no poder da arte como ferramenta de conexão, autoestima e saúde emocional — especialmente na maturidade. Meu propósito é transformar cada encontro em uma experiência única, significativa e cheia de cores\"",
+      "image": "https://raw.githubusercontent.com/DistopiaTunes/cotelier/refs/heads/main/src/assets/img/profs/monica.jpg",
+      "instagram": "https://instagram.com/monicatatuadora",
+      "instagramLabel": "@monicatatuadora"
+    },
+    {
+      "id": 4,
+      "name": "Carlos Alexandre",
+      "role": "Desenhista, Ilustrador e Professor",
+      "bio": "Carlos Alexandre tem sólida experiência em desenho, ilustração digital e tradicional, quadrinhos e mangás. Já ilustrou diversos livros e projetos editoriais. Domina técnicas variadas e incentiva criatividade e expressão em seus alunos.",
+      "fullBio": "Carlos Alexandre atua há 10 anos nas artes visuais, com experiência em desenho, ilustração digital e tradicional, quadrinhos, além de adicionar ilustração de mangás e animes ao seu repertório artístico. Já ilustrou mais de dez livros infantis — vários publicados — além de revistas, capas, mascotes e projetos editoriais. Domina ferramentas como Photoshop e Illustrator, criando personagens, narrativas visuais e artes em diversos estilos. Também possui prática em retratos realistas, aquarela e lápis de cor. Como professor, dedica-se à formação de novos artistas, incentivando criatividade, técnica e expressão pessoal.",
+      "image": "https://raw.githubusercontent.com/DistopiaTunes/cotelier/refs/heads/main/src/assets/img/profs/alex.jpg",
+      "instagram": "https://instagram.com/alexandrestudio182",
+      "instagramLabel": "@alexandrestudio182"
+    },
+    {
+      "id": 5,
+      "name": "Alessa Souza",
+      "role": "Desenhista, Ilustradora, e professora",
+      "bio": "Há 10 anos Alessa Souza cria ilustrações delicadas e cheias de poesia, trazendo leveza e sensibilidade para cada traço. Busca inspirar criatividade através de sua abordagem lúdica e descontraída.",
+      "fullBio": "Alessa Souza é desenhista, ilustradora e professora, dedicada a cultivar a criatividade por meio de desenhos suaves e expressivos. Sua trajetória é marcada pela busca por inspiração em momentos simples e na natureza, transmitindo emoções e sonhos através de suas obras. Alessa conduz suas aulas de modo gentil, incentivando cada aluno a desenvolver sua própria voz artística, com olhar atento à harmonia e à sutileza das cores e formas. As ilustrações que cria são reconhecidas por despertar sensações de aconchego, imaginação e encantamento em quem as aprecia.",
+      "image": "https://raw.githubusercontent.com/DistopiaTunes/cotelier/refs/heads/main/src/assets/img/profs/alessa.jpeg",
+      "instagram": "https://instagram.com/alee_ilustra",
+      "instagramLabel": "@alee_ilustra/"
+    },
+    {
+      "id": 6,
+      "name": "Luciana Kotaka",
+      "role": "Ceramista e Psicóloga",
+      "bio": "Luciana Kotaka é ceramista e psicóloga, unindo as duas áreas em um trabalho que visa produzir peças que revelam nossa essência. A cerâmica possibilita um trabalho interno intenso...",
+      "fullBio": "Luciana Kotaka é ceramista e psicóloga, unindo as duas áreas em um trabalho que visa produzir peças que revelam nossa essência. A cerâmica possibilita um trabalho interno intenso, pois o processo entre a criação e a finalização das peças nos leva a confrontar aspectos como o tempo, o perfeccionismo, o estado de presença e a frustração. Um trabalho artístico e emocional.",
+      "image": "https://raw.githubusercontent.com/DistopiaTunes/cotelier/refs/heads/main/src/assets/img/profs/luciana.jpeg",
+      "instagram": "https://instagram.com/lu.ceramicando",
+      "instagramLabel": "@lu.ceramicando"
+    },
+    {
+      "id": 7,
+      "name": "Ivo Nissola",
+      "role": "Calígrafo e Professor",
+      "bio": "Ivo Nissola é artista, escritor e professor de caligrafia com 38 anos de experiência, tendo publicado dois manuais e formado alunos de diversas idades. Após longa carreira bancária, dedicou-se também a segmentos como comércio, indústria, artes e eventos.",
+      "fullBio": "Ivo Nissola é artista, escritor e professor de caligrafia com 38 anos de experiência, tendo publicado dois manuais e formado alunos de diversas idades em caligrafia e artes visuais. Após uma longa carreira bancária, expandiu sua atuação para segmentos como comércio, indústria, artes e eventos, sempre aliando o rigor técnico à sensibilidade artística. Como professor no Cotelier, dedica-se ao ensino da caligrafia estimulando em seus alunos o desenvolvimento da técnica, criatividade e expressão pessoal. Sua trajetória é marcada pela paixão em compartilhar conhecimento e inspirar pessoas a buscarem novas possibilidades por meio da escrita manual.",
+      "image": "https://raw.githubusercontent.com/DistopiaTunes/cotelier/refs/heads/main/src/assets/img/profs/ivo.jpeg",
+      "instagram": "",
+      "instagramLabel": ""
+    },
+    {
+      "id": 8,
+      "name": "Diego Nascimento",
+      "role": "Artista e Professor",
+      "bio": "Diego Nascimento é artista plástico e professor, explorando pintura e a representação da natureza desde a infância. Desde cedo, encontrou na pintura uma forma de observar o mundo e expressar sentimentos, inspirando-se especialmente na beleza e delicadeza das flores do jardim de sua infância.",
+      "fullBio": "Diego Nascimento é artista plástico e professor cuja relação com a arte se desenvolveu desde cedo, tendo a pintura como linguagem para observar o mundo e expressar sentimentos. Inspirado pela beleza, cores e delicadeza das flores, especialmente as do jardim de sua infância, construiu uma trajetória marcada pela busca do significado singular em cada obra. Incentiva o desenvolvimento criativo e emocional de cada pessoa, defendendo a pintura como forma de revelar histórias, emoções e a essência de quem pinta, onde cada cor, pincelada e detalhe trazem à tona a sensibilidade única de cada artista.",
+      "image": "https://raw.githubusercontent.com/DistopiaTunes/cotelier/refs/heads/main/src/assets/img/profs/diego.jpeg",
+      "instagram": "https://instagram.com/nascimento_da_arte",
+      "instagramLabel": "@nascimento_da_arte"
+    }
+  ],
+  "schedule": [
+    {
+      "day": "Segunda-feira",
+      "title": "Oficina de Desenho Artístico e Pintura em Tela Kids",
+      "teacherId": 5,
+      "available": true,
+      "schedule": "Segunda-feira pela manhã: *09:30 às 11:00*\nTarde: *14:00 às 15:30h*, *16:00 às 17:30h* e *18:30 às 20h* — Indicado para crianças de 5 a 10 anos",
+      "description": "Perfeito para quem está começando sua jornada artística. Aprenda técnicas fundamentais de desenho e pintura, luz e sombra, proporção, teoria das cores e mais.",
+      "buttonLabel": "Agende uma aula experimental",
+      "whatsappMessage": "Olá! Gostaria de informações sobre o curso da Prof. Alessa nas segundas-feiras"
+    },
+    {
+      "day": "Terça-feira",
+      "title": "Curso de Caligrafia",
+      "teacherId": 7,
+      "available": true,
+      "schedule": "Terças-feiras das *09h às 11h*",
+      "description": "Desenvolva a arte da escrita elegante! Neste curso, você aprenderá técnicas clássicas e modernas de caligrafia, seja para convites, decoração ou aprimoramento pessoal da sua letra. Aberto a todos os níveis.",
+      "buttonLabel": "Agende uma aula experimental",
+      "whatsappMessage": "Olá! Gostaria de informações sobre o Curso de Caligrafia com o Prof. Ivo às terças-feiras de manhã"
+    },
+    {
+      "day": "Terça-feira",
+      "title": "Oficina Livre de Desenho Artístico e Pintura em Tela",
+      "teacherId": 1,
+      "available": true,
+      "schedule": "Terças-feiras das *14h às 15:30h* - Faixa etária: acima de 12 anos",
+      "description": "Ideal para adolescentes e adultos que desejam desenvolver ou aprimorar suas habilidades em artes visuais. Aprenda e aprofunde técnicas de desenho e pintura, incluindo luz e sombra, proporção, teoria das cores e outros fundamentos para elevar sua expressão artística.",
+      "buttonLabel": "Agende uma aula experimental",
+      "whatsappMessage": "Olá! Gostaria de informações sobre o curso da Prof. Márcia nas terças-feiras"
+    },
+    {
+      "day": "Terça-feira",
+      "title": "Oficina Livre de Desenho Artístico e Pintura em Tela",
+      "teacherId": 1,
+      "available": true,
+      "schedule": "Terças-feiras das *16h às 17:30h* - Faixa etária: a partir de 8 a 11 anos",
+      "description": "Ideal para adolescentes e adultos que desejam desenvolver ou aprimorar suas habilidades em artes visuais. Aprenda e aprofunde técnicas de desenho e pintura, incluindo luz e sombra, proporção, teoria das cores e outros fundamentos para elevar sua expressão artística.",
+      "buttonLabel": "Agende uma aula experimental",
+      "whatsappMessage": "Olá! Gostaria de informações sobre o curso da Prof. Márcia nas terças-feiras"
+    },
+    {
+      "day": "Terça-feira",
+      "title": "Oficina Livre de Pintura em Tela",
+      "teacherId": 8,
+      "available": true,
+      "schedule": "Terças-feiras das *18:30 às 20:00h* - Faixa etária: a partir de 8 anos",
+      "description": "Ideal para quem deseja desenvolver ou aprimorar suas habilidades em pintura. Aprenda técnicas, explore materiais e aprofunde seus conhecimentos para ampliar sua expressão artística na pintura.",
+      "buttonLabel": "Agende uma aula experimental",
+      "whatsappMessage": "Olá! Gostaria de informações sobre o curso do Prof. Diego nas terças-feiras"
+    },
+    {
+      "day": "Quarta-feira",
+      "title": "Oficina Livre de Desenho Artístico e Pintura em Tela",
+      "teacherId": 1,
+      "available": true,
+      "schedule": "Quartas-feiras das *8h às 09:30h* - Faixa Etária: A partir de 12 anos",
+      "description": "Perfeito para quem está começando sua jornada artística. Aprenda técnicas fundamentais de desenho e pintura, luz e sombra, proporção, teoria das cores e mais.",
+      "buttonLabel": "Agende uma aula experimental",
+      "whatsappMessage": "Olá! Gostaria de informações sobre o curso da Prof. Márcia nas quartas-feiras"
+    },
+    {
+      "day": "Quarta-feira",
+      "title": "Oficina Livre de Desenho Artístico e Pintura em Tela",
+      "teacherId": 1,
+      "available": true,
+      "schedule": "Quartas-feiras das *9:30 às 11h* - Faixa Etária: De 7 a 11 anos",
+      "description": "Perfeito para quem está começando sua jornada artística. Aprenda técnicas fundamentais de desenho e pintura, luz e sombra, proporção, teoria das cores e mais.",
+      "buttonLabel": "Agende uma aula experimental",
+      "whatsappMessage": "Olá! Gostaria de informações sobre o curso Oficina Kids da Prof. Márcia nas quartas-feiras"
+    },
+    {
+      "day": "Quarta-feira",
+      "title": "Oficina Livre de Desenho Artístico e Pintura em Tela",
+      "teacherId": 1,
+      "available": true,
+      "schedule": "Quartas-feiras das *14h às 15:30h* - Faixa etária: a partir de 8 a 11 anos",
+      "description": "Perfeito para quem está começando sua jornada artística. Aprenda técnicas fundamentais de desenho e pintura, luz e sombra, proporção, teoria das cores e mais.",
+      "buttonLabel": "Agende uma aula experimental",
+      "whatsappMessage": "Olá! Gostaria de informações sobre o curso da Prof. Márcia nas quartas-feiras"
+    },
+    {
+      "day": "Quarta-feira",
+      "title": "Oficina Livre de Desenho Artístico e Pintura em Tela",
+      "teacherId": 1,
+      "available": true,
+      "schedule": "Quartas-feiras das *16h às 17:30h* - Faixa Etária: A partir de 12 anos",
+      "description": "Ideal para adolescentes e adultos que desejam desenvolver ou aprimorar suas habilidades em artes visuais. Aprenda e aprofunde técnicas de desenho e pintura, incluindo luz e sombra, proporção, teoria das cores e outros fundamentos para elevar sua expressão artística.",
+      "buttonLabel": "Agende uma aula experimental",
+      "whatsappMessage": "Olá! Gostaria de informações sobre o curso da Prof. Márcia nas quartas-feiras"
+    },
+    {
+      "day": "Quinta-feira",
+      "title": "Desenho para Jovens e Adultos",
+      "teacherId": 1,
+      "available": false,
+      "schedule": "Quintas-feiras das *10:00 às 12:00*",
+      "description": "Para todos entusiastas do desenho artístico, do básico ao avançado.",
+      "buttonLabel": "Deixe seu nome na lista de espera",
+      "whatsappMessage": "Olá! Gostaria de entrar na lista de espera do curso de Desenho para Jovens e Adultos da Prof. Márcia nas quintas-feiras"
+    },
+    {
+      "day": "Quinta-feira",
+      "title": "Desenho para Adultos",
+      "teacherId": 4,
+      "available": true,
+      "schedule": "Quintas-feiras das *19:30 às 21:00*",
+      "description": "Para todos entusiastas do desenho artístico, do básico ao avançado.",
+      "buttonLabel": "Deixe seu nome na lista de espera",
+      "whatsappMessage": "Olá! Gostaria de entrar na lista de espera do curso de Desenho para Jovens e Adultos da Prof. Márcia nas quintas-feiras"
+    },
+    {
+      "day": "Sexta-feira",
+      "title": "Workshops de Cerâmica (1ª sexta-feira de cada mês)",
+      "teacherId": 6,
+      "available": true,
+      "schedule": "primeiras sextas-feiras de cada mês das *19:00 às 21:30* - Faixa etária: a partir de 12 anos",
+      "description": "Workshops de cerâmica para todos os níveis de habilidade. Aprenda a modelar, moldar, pintar e esmaltar sua própria cerâmica.",
+      "buttonLabel": "Agende uma aula experimental",
+      "whatsappMessage": "Olá! Gostaria de informações sobre o Workshops de Cerâmica com a Profª. Luciana"
+    },
+    {
+      "day": "Sábado",
+      "title": "Ateliê Multidisciplinar",
+      "teacherId": 2,
+      "available": true,
+      "schedule": "Sábados das *09:00 às 10:30* e *10:30 às 12:00* - Faixa etária: a partir de 12 anos",
+      "description": "Ideal para quem busca desenvolver sua própria linguagem artística. Explore livremente entre as técnicas de pintura a óleo ou acrílica, desenho artístico, gravura e ilustração digital",
+      "buttonLabel": "Agende uma aula experimental",
+      "whatsappMessage": "Olá! Gostaria de informações sobre o Ateliê Multidisciplinar com o Prof. Raphael"
+    },
+    {
+      "day": "Sábado",
+      "title": "Anime e Mangá",
+      "teacherId": 4,
+      "available": true,
+      "schedule": "Sábados das *14:00 às 15:30 e 15:30 às 17:00* - Faixa etária: a partir de 7 anos",
+      "description": "Perfeito para quem quer aprender a criar personagens no estilo mangá e anime. Técnicas de desenho anatômico, expressões faciais, poses, narrativa visual e construção de estilo individual.",
+      "buttonLabel": "Agende uma aula experimental",
+      "whatsappMessage": "Olá! Gostaria de informações sobre o Curso de Anime e Mangá com o Prof. Carlos"
+    },
+    {
+      "day": "Sábado",
+      "title": "Ilustração (Digital, Tradicional e Aquarela)",
+      "teacherId": 4,
+      "available": true,
+      "schedule": "Sábados das *15:00 às 16:00* - Faixa etária: a partir de 7 anos",
+      "description": "Curso ideal para quem deseja desenvolver ilustração artística em diferentes técnicas. Inclui ilustração digital, tradicional, aquarela, quadrinhos, caricatura e ilustração infantil.",
+      "buttonLabel": "Agende uma aula experimental",
+      "whatsappMessage": "Olá! Gostaria de informações sobre a Oficina de Ilustração"
+    }
+  ],
+  "pinturaEmTela": [
+    {
+      "dia": "Terça-feira",
+      "faixa": "14h às 15h30",
+      "publico": "A partir de 12 anos"
+    },
+    {
+      "dia": "Terça-feira",
+      "faixa": "16h às 17h30",
+      "publico": "De 8 a 11 anos"
+    },
+    {
+      "dia": "Quarta-feira",
+      "faixa": "8h às 9h30",
+      "publico": "A partir de 12 anos"
+    },
+    {
+      "dia": "Quarta-feira",
+      "faixa": "14h às 15h30",
+      "publico": "De 8 a 11 anos"
+    },
+    {
+      "dia": "Quarta-feira",
+      "faixa": "16h às 17h30",
+      "publico": "A partir de 12 anos"
+    }
+  ]
+}
