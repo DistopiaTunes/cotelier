@@ -94,6 +94,16 @@
       "whatsappMessage": "Olá! Gostaria de informações sobre o curso da Prof. Alessa nas segundas-feiras"
     },
     {
+      "day": "Segunda-feira",
+      "title": "Nascimento da Arte - Oficina de Pintura em Tela",
+      "teacherId": 8,
+      "available": true,
+      "schedule": "Segundas-feiras das *09h às 11h*",
+      "description": "",
+      "buttonLabel": "Agende uma aula experimental",
+      "whatsappMessage": "Olá! Gostaria de informações sobre o curso "
+    },
+    {
       "day": "Terça-feira",
       "title": "Curso de Caligrafia",
       "teacherId": 7,
