@@ -144,6 +144,16 @@
       "whatsappMessage": "Olá! Gostaria de informações sobre o curso do Prof. Diego nas terças-feiras"
     },
     {
+      "day": "Terça-feira",
+      "title": "Nascimento da Arte - Oficina de Pintura em Tela",
+      "teacherId": 8,
+      "available": true,
+      "schedule": "Terças-feiras das *19h às 20h30*",
+      "description": "Ideal para quem deseja desenvolver ou aprimorar suas habilidades em pintura. Aprenda técnicas, explore materiais e aprofunde seus conhecimentos para ampliar sua expressão artística na pintura.",
+      "buttonLabel": "Agende uma aula experimental",
+      "whatsappMessage": "Olá! Gostaria de informações sobre o curso "
+    },
+    {
       "day": "Quarta-feira",
       "title": "Oficina Livre de Desenho Artístico e Pintura em Tela",
       "teacherId": 1,
